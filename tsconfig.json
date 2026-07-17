@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/component/ui/button.jsx", "app/component/GuidesResourcesSection.jsx", "app/component/VpnComparisonSection.jsx", "app/component/VpnExpertiseSection.jsx"  ],
   "exclude": ["node_modules"]
 }
